@@ -1,0 +1,6 @@
+{
+  "name": "Remote Career Hub",
+  "description": "A professional job search portal for remote career opportunities, featuring a comprehensive categorization system and an interactive application tracking dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

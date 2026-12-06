@@ -1,0 +1,11 @@
+name = "remote-career"
+compatibility_date = "2025-01-01"
+pages_build_output_dir = "dist"
+
+# Bind your Cloudflare D1 database below after creating it in Cloudflare:
+# 1. Run: npx wrangler d1 create remote-career-db
+# 2. Replace database_id with the ID printed by Wrangler (or bind "DB" in Cloudflare Pages Settings -> Functions -> D1 database bindings)
+[[d1_databases]]
+binding = "DB"
+database_name = "remote-career-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
