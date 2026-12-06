@@ -14,6 +14,21 @@
       content="A professional job search portal for remote career opportunities, featuring a comprehensive categorization system and an interactive application tracking dashboard."
     />
     <link rel="icon" type="image/png" href="https://lh3.googleusercontent.com/d/1lwHphzZD_Fcl5jKPj68FghB7hBvRAZK0" />
+    <script>
+      (function() {
+        try {
+          var _fetch = window.fetch;
+          Object.defineProperty(window, 'fetch', {
+            get: function() { return _fetch; },
+            set: function(v) { _fetch = v; },
+            configurable: true,
+            enumerable: true
+          });
+        } catch (e) {
+          // ignore
+        }
+      })();
+    </script>
   </head>
   <body class="bg-slate-50 text-slate-800 antialiased min-h-screen font-sans">
     <div id="root"></div>
